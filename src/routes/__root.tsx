@@ -23,7 +23,17 @@ export const Route = createRootRoute({
     ],
   }),
   component: RootComponent,
+  notFoundComponent: NotFoundComponent,
 })
+
+function NotFoundComponent() {
+  return (
+    <div style={{ padding: '2rem', textAlign: 'center' }}>
+      <h1>404 - Página no encontrada</h1>
+      <p>Lo sentimos, la página que buscas no existe.</p>
+    </div>
+  )
+}
 
 function RootComponent() {
   return (
