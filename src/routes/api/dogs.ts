@@ -1,11 +1,13 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { json } from '@tanstack/react-start'
 
-const db: { dogs: string[] } = { dogs: [
-  'Fido',
-  'Rex',
-  'Buddy',
-] }
+const db: { dogs: string[] } = {
+  dogs: [
+    'Fido',
+    'Rex',
+    'Buddy',
+  ]
+}
 
 export const Route = createFileRoute('/api/dogs')({
   server: {
